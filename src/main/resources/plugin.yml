@@ -1,0 +1,18 @@
+name: BetterVanish
+version: '1.0'
+main: bettervanish.BetterVanish
+api-version: '1.19'
+author: YourName
+description: A single-file vanish plugin with logging and effects.
+commands:
+  vanish:
+    description: Toggles vanish mode.
+    usage: /<command>
+    aliases: [v]
+permissions:
+  bettervanish.use:
+    description: Allows players to use /vanish.
+    default: op
+  bettervanish.see:
+    description: Allows staff to see vanished players.
+    default: op
